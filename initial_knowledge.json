@@ -1,0 +1,103 @@
+[
+    {
+        "idtf": "ovsyanka",
+        "definition": "Овсянка: каша из овсяных хлопьев, 389 ккал на 100 г (сухие), белки 16.9 г, жиры 6.9 г, углеводы 66.3 г, вегетарианская, для похудения",
+        "category": "nutrition_vegan_pohudenie"
+    },
+    {
+        "idtf": "avokado",
+        "definition": "Авокадо: фрукт, 160 ккал на 100 г, белки 2 г, жиры 14.7 г, углеводы 8.5 г, вегетарианская, для здорового питания",
+        "category": "nutrition_vegan_zdorovie"
+    },
+    {
+        "idtf": "kurinaya_grudka",
+        "definition": "Куриная грудка: отварная, 165 ккал на 100 г, белки 31 г, жиры 3.6 г, углеводы 0 г, для набора массы",
+        "category": "nutrition_regular_nabor"
+    },
+    {
+        "idtf": "grecheskiy_salat",
+        "definition": "Греческий салат: огурцы, помидоры, фета, оливки, 150 ккал на 100 г, вегетарианская, для похудения",
+        "category": "nutrition_vegan_pohudenie"
+    },
+    {
+        "idtf": "kino_s_oveshami",
+        "definition": "Киноа с овощами: 180 ккал на 100 г, белки 6 г, жиры 3 г, углеводы 28 г, вегетарианская, для поддержания здоровья",
+        "category": "nutrition_vegan_zdorovie"
+    },
+    {
+        "idtf": "banan",
+        "definition": "Банан: 89 ккал на 100 г, белки 1.1 г, жиры 0.3 г, углеводы 22.8 г, вегетарианская, для энергии",
+        "category": "nutrition_vegan_energiya"
+    },
+    {
+        "idtf": "yaytsa_varenye",
+        "definition": "Яйца вареные: 155 ккал на 100 г (2 яйца), белки 12.6 г, жиры 10.6 г, углеводы 1.1 г, для набора массы",
+        "category": "nutrition_regular_nabor"
+    },
+    {
+        "idtf": "ovoschnoy_sup",
+        "definition": "Овощной суп: 35 ккал на 100 г, белки 1 г, жиры 0.2 г, углеводы 7 г, вегетарианская, для похудения",
+        "category": "nutrition_vegan_pohudenie"
+    },
+    {
+        "idtf": "grekh",
+        "definition": "Гречка: 343 ккал на 100 г (сухая), белки 13.3 г, жиры 3.3 г, углеводы 71.5 г, вегетарианская, для здоровья",
+        "category": "nutrition_vegan_zdorovie"
+    },
+    {
+        "idtf": "tvorog_5",
+        "definition": "Творог 5%: 121 ккал на 100 г, белки 17.2 г, жиры 5 г, углеводы 3 г, для набора массы",
+        "category": "nutrition_regular_nabor"
+    },
+    {
+        "idtf": "orehi_mindal",
+        "definition": "Миндаль: 579 ккал на 100 г, белки 21.2 г, жиры 49.9 г, углеводы 21.6 г, вегетарианская, для энергии",
+        "category": "nutrition_vegan_energiya"
+    },
+    {
+        "idtf": "rybnyy_salat",
+        "definition": "Рыбный салат: тунец, овощи, 180 ккал на 100 г, белки 20 г, жиры 8 г, углеводы 5 г, для здоровья",
+        "category": "nutrition_regular_zdorovie"
+    },
+    {
+        "idtf": "yabloko",
+        "definition": "Яблоко: 52 ккал на 100 г, белки 0.3 г, жиры 0.2 г, углеводы 13.8 г, вегетарианская, для похудения",
+        "category": "nutrition_vegan_pohudenie"
+    },
+    {
+
+        "idtf": "govyadina_tushenaya",
+        "definition": "Тушеная говядина: 250 ккал на 100 г, белки 25 г, жиры 15 г, углеводы 0 г, для набора массы",
+        "category": "nutrition_regular_nabor"
+    },
+    {
+        "idtf": "chay_zelenyy",
+        "definition": "Зеленый чай: 0 ккал на 100 мл, без белков/жиров/углеводов, вегетарианский, для здоровья",
+        "category": "nutrition_vegan_zdorovie"
+    },
+    {
+        "idtf": "ovsyanye_hlopiya",
+        "definition": "Овсяные хлопья с молоком: 120 ккал на 100 г, белки 4 г, жиры 2 г, углеводы 20 г, для поддержания",
+        "category": "nutrition_regular_podderzhanie"
+    },
+    {
+        "idtf": "morkovnyy_sok",
+        "definition": "Морковный сок: 41 ккал на 100 мл, белки 1 г, жиры 0.1 г, углеводы 9.6 г, вегетарианский, для здоровья",
+        "category": "nutrition_vegan_zdorovie"
+    },
+    {
+        "idtf": "ris_belyy",
+        "definition": "Белый рис: 130 ккал на 100 г (вареный), белки 2.7 г, жиры 0.3 г, углеводы 28.2 г, для энергии",
+        "category": "nutrition_regular_energiya"
+    },
+    {
+        "idtf": "tuna_salat",
+        "definition": "Салат с тунцом: 150 ккал на 100 г, белки 18 г, жиры 6 г, углеводы 5 г, для здоровья",
+        "category": "nutrition_regular_zdorovie"
+    },
+    {
+        "idtf": "belki",
+        "definition": "Белки: макронутриент, необходим для мышц, содержится в мясе, рыбе, яйцах, бобовых, 4 ккал/г",
+        "category": "nutrition_general"
+    }
+]

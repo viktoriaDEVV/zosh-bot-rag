@@ -197,7 +197,7 @@ main = ReplyKeyboardMarkup(
          KeyboardButton(text='Добавить понятие')
         ],
         [
-            KeyboardButton(text='💬 Спросить у ИИ'),  # Новая кнопка
+            KeyboardButton(text='💬 Спросить о питании'),  # Новая кнопка
             KeyboardButton(text='📚 Управление знаниями')  # Новая кнопка
         ],
         [
@@ -239,7 +239,7 @@ fuction_keyboard = InlineKeyboardMarkup(
         [InlineKeyboardButton(text="Поиск определения",callback_data='found_defenition')],
         [InlineKeyboardButton(text='Добавить понятие',callback_data='add_defenition')],
         # Новые кнопки для RAG
-        [InlineKeyboardButton(text='💬 Задать вопрос ИИ', callback_data='rag_question')],
+        [InlineKeyboardButton(text='💬 Спросить о питании', callback_data='rag_question')],
         [InlineKeyboardButton(text='➕ Добавить знание для ИИ', callback_data='create_rag_knowledge')],
         [InlineKeyboardButton(text='📊 Просмотреть знания ИИ', callback_data='view_rag_knowledge')]
     ]
@@ -257,7 +257,7 @@ reminder_type_keyboard = InlineKeyboardMarkup(inline_keyboard=[
 
 recommend_keyboard = InlineKeyboardMarkup(
     inline_keyboard=[
-        [InlineKeyboardButton(text="🍽 Питание", callback_data='food_recommend')],
+        [InlineKeyboardButton(text="🍽 Питание", callback_data='nutrition_advice')],
         [InlineKeyboardButton(text="🌿 Полезные привычки", callback_data='habits_recommend')]
     ]
 )
@@ -353,12 +353,11 @@ def knowledge_categories_keyboard():
         ]
     )
 
-# Клавиатура для управления знаниями RAG
 def knowledge_management_keyboard():
     return InlineKeyboardMarkup(
         inline_keyboard=[
-            [InlineKeyboardButton(text="➕ Добавить новое знание", callback_data="create_rag_knowledge")],
-            [InlineKeyboardButton(text="📊 Просмотреть все знания", callback_data="view_rag_knowledge")],
-            [InlineKeyboardButton(text="💬 Спросить ИИ", callback_data="rag_question")]
+            [InlineKeyboardButton(text="➕ Добавить знание", callback_data="create_rag_knowledge")],
+            [InlineKeyboardButton(text="📊 Просмотреть знания", callback_data="view_rag_knowledge")],
+            [InlineKeyboardButton(text="🍎 Спросить о питании", callback_data="rag_question")]  # ОБЩИЕ ВОПРОСЫ
         ]
     )

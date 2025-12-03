@@ -1,0 +1,12 @@
+{
+    "name": "Вика",
+    "age": "19",
+    "phone": "+375293673343",
+    "gender": "w",
+    "weight": "48.0",
+    "height": "161.0",
+    "goal": "поддержание",
+    "diet": "обычная",
+    "activity_level": 3,
+    "allergies": "лактоза"
+}

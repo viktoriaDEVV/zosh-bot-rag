@@ -45,9 +45,7 @@ class RAGDataManager:
         await self.initialize()
         
         try:
-            # Получаем все документы из ChromaDB
             all_docs = self.vector_store.get()
-            
             knowledge_items = []
             if all_docs and 'documents' in all_docs:
                 for i, doc in enumerate(all_docs['documents']):
@@ -58,7 +56,6 @@ class RAGDataManager:
                         "content_preview": doc[:100] + "..." if len(doc) > 100 else doc,
                         "source": metadata.get('source', 'user_created')
                     })
-            
             return knowledge_items
         except Exception as e:
             print(f"❌ Ошибка получения знаний: {e}")
@@ -74,6 +71,40 @@ class RAGDataManager:
         except Exception as e:
             print(f"❌ Ошибка поиска: {e}")
             return []
+        
+    async def clear_collection(self):
+        """Очищает всю коллекцию векторной БД"""
+        await self.initialize()
+        
+        try:
+            self.vector_store.delete_collection()
+            self.vector_store = Chroma(
+                collection_name="health_knowledge_base",
+                persist_directory="./rag_vector_db",
+                embedding_function=self.embeddings
+            )
+            print("✅ Коллекция Chroma очищена")
+            return True
+        except Exception as e:
+            print(f"❌ Ошибка очистки коллекции: {e}")
+            return False
 
-# Глобальный экземпляр
+# Глобальный экземпляр (перемещаем раньше)
 rag_data_manager = RAGDataManager()
+
+async def add_test_data():
+    await rag_data_manager.add_knowledge_item(
+        title="план_без_лактозы_поддержание",
+        content=(
+            "План питания для поддержания веса без лактозы:\n"
+            "- Завтрак: овсянка на воде - 50 г, 190 ккал, банан - 100 г, 90 ккал.\n"
+            "- Обед: гречка - 100 г, 120 ккал, тушёные овощи - 200 г, 80 ккал, растительное масло - 10 г, 90 ккал.\n"
+            "- Ужин: запечённая рыба - 150 г, 180 ккал, салат из огурцов и помидоров - 150 г, 30 ккал, оливковое масло - 10 г, 90 ккал.\n"
+            "Альтернативы молочным продуктам: кокосовое молоко - 50 ккал на 100 мл, ореховые пасты - 600 ккал на 100 г."
+        ),
+        category="meal_plan"
+    )
+
+# Выполняем добавление тестовых данных только при запуске модуля
+if __name__ == "__main__":
+    asyncio.run(add_test_data())

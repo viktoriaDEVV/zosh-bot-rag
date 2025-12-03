@@ -9,15 +9,15 @@ from app.reminder_handler import ReminderManager
 from apscheduler.schedulers.asyncio import AsyncIOScheduler
 import app.reminder_instance as reminder_instance
 
-from ostis_client import connect_to_ostis
-
+from ostis_manager import setup_ostis_connection
 from app.rag_handlers import router as rag_router
-from app.rag_creation_handlers import router as rag_creation_router  # Новый импорт
+from app.rag_creation_handlers import router as rag_creation_router
+from initial_data_loader import load_initial_data
 
 load_dotenv()
 
 async def main():
-    connect_to_ostis()
+    setup_ostis_connection()  # Синхронная функция, запускаем напрямую
 
     bot = Bot(token=os.getenv('BOT_TOKEN'))
     dp = Dispatcher()
@@ -32,14 +32,12 @@ async def main():
     dp.include_router(main_router)
     dp.include_router(definition_router)
     dp.include_router(rag_router)
-    dp.include_router(rag_creation_router)  # Регистрируем новый роутер
+    dp.include_router(rag_creation_router)
 
-    # Если нужно, сохраните reminder_manager куда-то глобально или в app.reminder_instance
-    # Например:
-    # from app import reminder_instance
-    # reminder_instance.reminder_manager = reminder_manager
+    # print("Загрузка начальных данных в OSTIS и Chroma...")
+    # await load_initial_data("initial_knowledge.json")  # Асинхронный вызов
 
-    await bot.delete_webhook()
+    await bot.delete_webhook()  
     await dp.start_polling(bot)
 
 if __name__ == "__main__":
